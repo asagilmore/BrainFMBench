@@ -1,0 +1,2 @@
+https://huggingface.co/huggingbrain/Dinov3d-Neuro/resolve/highres/config.yaml
+https://huggingface.co/huggingbrain/Dinov3d-Neuro/resolve/highres/eval/training_24999/teacher_checkpoint.pth
