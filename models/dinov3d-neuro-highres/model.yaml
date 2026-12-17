@@ -3,7 +3,7 @@ authors:
 - Gilmore, A.
 - Rokem, A.
 submitted_by: Rokem, Ariel
-description: DINOv3 3D ViT-B/16 trained from scratch on FOMO300K (no diffusion); CLS token,
+description: DINOv3 3D ViT-B/16 trained from scratch on FOMO300K (no diffusion); teacher checkpoint training_122999, highres checkpoint 24999 CLS token
 preprocessing: turboprep
 embedding_dim: 792
 architecture: 3D ViT-B/16, RoPE positional embedding, no register tokens; CLS token of the teacher backbone
